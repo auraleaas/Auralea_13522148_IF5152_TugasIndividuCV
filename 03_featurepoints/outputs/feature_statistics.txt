@@ -1,0 +1,22 @@
+================================================================================
+FEATURE DETECTION STATISTICS SUMMARY
+================================================================================
+
+       Image        Method  Num Features Max Response Min Response Avg Size   Parameters
+   cameraman Harris Corner          4199     1.24e+08     1.24e+06      N/A       k=0.04
+   cameraman          SIFT           791         0.10          N/A     4.82      Default
+   cameraman          FAST          6155       183.00        10.00      N/A threshold=10
+       coins Harris Corner          7144     4.73e+07     4.74e+05      N/A       k=0.04
+       coins          SIFT           655         0.08          N/A     4.48      Default
+       coins          FAST          3470       175.00        10.00      N/A threshold=10
+checkerboard Harris Corner          1225     8.71e+07     8.71e+07      N/A       k=0.04
+checkerboard          SIFT           134         0.13          N/A    15.26      Default
+checkerboard          FAST           196        79.00        79.00      N/A threshold=10
+     chelsea Harris Corner           463     4.36e+07     4.37e+05      N/A       k=0.04
+     chelsea          SIFT           542         0.04          N/A     4.99      Default
+     chelsea          FAST          3027       146.00        10.00      N/A threshold=10
+       todai Harris Corner         34214     2.71e+08     2.71e+06      N/A       k=0.04
+       todai          SIFT         17050         0.12          N/A     3.11      Default
+       todai          FAST         67863       240.00        10.00      N/A threshold=10
+
+================================================================================

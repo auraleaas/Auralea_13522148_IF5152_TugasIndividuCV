@@ -1,0 +1,11 @@
+Image,Method,Kernel Size,Threshold Low,Threshold High,Note
+cameraman,Sobel,3,N/A,N/A,Gradient magnitude
+cameraman,Canny,Auto (3x3),50,150,Ratio 3:1
+coins,Sobel,3,N/A,N/A,Gradient magnitude
+coins,Canny,Auto (3x3),50,150,Ratio 3:1
+checkerboard,Sobel,3,N/A,N/A,Gradient magnitude
+checkerboard,Canny,Auto (3x3),50,150,Ratio 3:1
+chelsea,Sobel,3,N/A,N/A,Gradient magnitude
+chelsea,Canny,Auto (3x3),50,150,Ratio 3:1
+todai,Sobel,3,N/A,N/A,Gradient magnitude
+todai,Canny,Auto (3x3),50,150,Ratio 3:1

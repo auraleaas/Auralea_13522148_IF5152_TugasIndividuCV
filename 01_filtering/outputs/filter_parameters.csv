@@ -1,0 +1,11 @@
+Image,Filter Type,Kernel Size,Sigma
+cameraman,Gaussian,5x5,1.5
+cameraman,Median,5x5,N/A
+coins,Gaussian,5x5,1.5
+coins,Median,5x5,N/A
+checkerboard,Gaussian,5x5,1.5
+checkerboard,Median,5x5,N/A
+chelsea,Gaussian,5x5,1.5
+chelsea,Median,5x5,N/A
+todai,Gaussian,5x5,1.5
+todai,Median,5x5,N/A
